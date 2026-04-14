@@ -1,1 +1,1 @@
-# licsence-plate-recognition
+# license-plate-recognition
